@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.0.1"
+  version: "5.0.2"
 
 package:
   name: django-grappelli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-grappelli/django_grappelli-${{ version }}.tar.gz
-  sha256: f291d5c596b0e1fc1e0e1bf819f472503c194a4ae3dfdd35b5b4c0a3bb67c101
+  sha256: 3a04e11a958728a66bffbd4214be58c3f48db46ddeee454f0133bcbf45ae9968
 
 build:
   number: 0
